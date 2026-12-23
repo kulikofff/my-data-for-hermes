@@ -1,0 +1,1 @@
+C:\Users\Andrey\Desktop\llama-b10358-bin-win-vulkan-x64\llama-server -m C:\Users\Andrey\Desktop\llama-b10358-bin-win-vulkan-x64\models\Inkling-2-Mini-UD-IQ1_S.gguf --ctx_size 128000 --port 13310 -ctk q8_0 -ctv q8_0 -b 512 -ub 128
